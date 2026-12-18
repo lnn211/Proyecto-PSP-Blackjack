@@ -1,0 +1,30 @@
+# Compilación
+target/
+out/
+bin/
+build/
+
+# Base de datos SQLite generada al ejecutar el servidor
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+
+# Ficheros con credenciales reales (no se suben nunca)
+servidor-local.properties
+*.secret
+
+# IDEs
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+nbproject/private/
+nbactions.xml
+
+# Sistema
+.DS_Store
+Thumbs.db
+logs/
